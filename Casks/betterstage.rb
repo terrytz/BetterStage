@@ -1,6 +1,6 @@
 cask "betterstage" do
-  version "2.3.4"
-  sha256 "877945d67c38892d65437a2646188aee5110b186d09eaaafc1a96a57aafa4173"
+  version "2.4.0"
+  sha256 "fa90fbfb3d537e5af4ae1d81f716fb40776fe0b3a51d1a3d82e351347068a375"
 
   url "https://update.betterstage.app/BetterStage-#{version}.dmg"
   name "BetterStage"
