@@ -13,8 +13,9 @@ cask "betterstage" do
   end
 
   auto_updates true
-  # Keep the comparison form for older Homebrew clients running newer macOS releases.
-  depends_on macos: ">= :sonoma"
+  # Before Homebrew 5.1.11, :sonoma meant macOS 14 only.
+  legacy_homebrew = Version.new(HOMEBREW_VERSION) < "5.1.11"
+  depends_on macos: legacy_homebrew ? ">= :sonoma" : :sonoma
 
   app "BetterStage.app"
 
